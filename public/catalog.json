@@ -2080,16 +2080,18 @@
     {
      "id": "4-64",
      "label": "4GB + 64GB",
-     "price": 16500,
+     "price": 17500,
      "mrp": 18999,
-     "stock": true
+     "stock": true,
+     "mrpLabel": "MOP"
     },
     {
      "id": "4-128",
      "label": "4GB + 128GB",
-     "price": 19500,
+     "price": 21000,
      "mrp": 22499,
-     "stock": true
+     "stock": true,
+     "mrpLabel": "MOP"
     }
    ],
    "hidden": false,
@@ -2122,23 +2124,26 @@
     {
      "id": "4-64",
      "label": "4GB + 64GB",
-     "price": 18000,
+     "price": 19500,
      "mrp": 20999,
-     "stock": true
+     "stock": true,
+     "mrpLabel": "MOP"
     },
     {
      "id": "4-128",
      "label": "4GB + 128GB",
-     "price": 20500,
+     "price": 22500,
      "mrp": 23999,
-     "stock": true
+     "stock": true,
+     "mrpLabel": "MOP"
     },
     {
      "id": "6-128",
      "label": "6GB + 128GB",
-     "price": 24000,
+     "price": 26000,
      "mrp": 27999,
-     "stock": true
+     "stock": true,
+     "mrpLabel": "MOP"
     }
    ],
    "hidden": false,
@@ -2171,9 +2176,10 @@
     {
      "id": "4-128",
      "label": "4GB + 128GB",
-     "price": 23000,
+     "price": 25500,
      "mrp": 26999,
-     "stock": true
+     "stock": true,
+     "mrpLabel": "MOP"
     },
     {
      "id": "6-128",
@@ -2214,16 +2220,18 @@
     {
      "id": "8-128",
      "label": "8GB + 128GB",
-     "price": 30000,
+     "price": 32000,
      "mrp": 34999,
-     "stock": true
+     "stock": true,
+     "mrpLabel": "MOP"
     },
     {
      "id": "8-256",
      "label": "8GB + 256GB",
-     "price": 33000,
+     "price": 35000,
      "mrp": 37999,
-     "stock": true
+     "stock": true,
+     "mrpLabel": "MOP"
     }
    ],
    "hidden": false,
@@ -2259,7 +2267,8 @@
      "label": "6GB + 128GB",
      "price": 34000,
      "mrp": 38999,
-     "stock": true
+     "stock": true,
+     "mrpLabel": "MOP"
     },
     {
      "id": "8-128",
@@ -2310,9 +2319,10 @@
     {
      "id": "8-256",
      "label": "8GB + 256GB",
-     "price": 41000,
+     "price": 43500,
      "mrp": 48999,
-     "stock": true
+     "stock": true,
+     "mrpLabel": "MOP"
     }
    ],
    "hidden": false,
@@ -2393,23 +2403,26 @@
     {
      "id": "8-128",
      "label": "8GB + 128GB",
-     "price": 51000,
+     "price": 55000,
      "mrp": 62999,
-     "stock": true
+     "stock": true,
+     "mrpLabel": "MOP"
     },
     {
      "id": "8-256",
      "label": "8GB + 256GB",
-     "price": 56000,
+     "price": 62000,
      "mrp": 69999,
-     "stock": true
+     "stock": true,
+     "mrpLabel": "MOP"
     },
     {
      "id": "8-512",
      "label": "8GB + 512GB",
-     "price": 65000,
+     "price": 71000,
      "mrp": 79999,
-     "stock": true
+     "stock": true,
+     "mrpLabel": "MOP"
     }
    ],
    "hidden": false,
@@ -2445,10 +2458,11 @@
    "variants": [
     {
      "id": "12-256",
-     "label": "12GB + 256GB",
-     "price": 78000,
-     "mrp": 94999,
-     "stock": true
+     "label": "8GB + 256GB",
+     "price": 76000,
+     "mrp": 89999,
+     "stock": true,
+     "mrpLabel": "MOP"
     }
    ],
    "hidden": false,
