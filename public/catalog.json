@@ -380,14 +380,16 @@
      "label": "12GB + 256GB",
      "price": 179999,
      "mrp": null,
-     "stock": true
+     "stock": true,
+     "hidden": true
     },
     {
      "id": "12-512",
      "label": "12GB + 512GB",
      "price": 199999,
      "mrp": null,
-     "stock": true
+     "stock": true,
+     "hidden": true
     }
    ],
    "hidden": false,
@@ -441,14 +443,16 @@
      "label": "256GB",
      "price": 199999,
      "mrp": null,
-     "stock": true
+     "stock": true,
+     "hidden": true
     },
     {
      "id": "512",
      "label": "512GB",
      "price": 219999,
      "mrp": null,
-     "stock": true
+     "stock": true,
+     "hidden": true
     }
    ],
    "hidden": false,
@@ -495,7 +499,8 @@
      "label": "12GB + 256GB",
      "price": 124999,
      "mrp": null,
-     "stock": true
+     "stock": true,
+     "hidden": true
     }
    ],
    "hidden": false,
@@ -545,7 +550,8 @@
      "label": "12GB + 256GB",
      "price": 174999,
      "mrp": null,
-     "stock": true
+     "stock": true,
+     "hidden": true
     }
    ],
    "hidden": false,
@@ -586,7 +592,8 @@
      "label": "256GB",
      "price": 95999,
      "mrp": null,
-     "stock": true
+     "stock": true,
+     "hidden": true
     }
    ],
    "hidden": false,
@@ -641,14 +648,16 @@
      "label": "256GB",
      "price": 154999,
      "mrp": null,
-     "stock": true
+     "stock": true,
+     "hidden": true
     },
     {
      "id": "1tb",
      "label": "1TB",
      "price": 214999,
      "mrp": null,
-     "stock": true
+     "stock": true,
+     "hidden": true
     }
    ],
    "hidden": false,
@@ -710,7 +719,8 @@
      "label": "12GB + 256GB",
      "price": 102999,
      "mrp": null,
-     "stock": true
+     "stock": true,
+     "hidden": true
     }
    ],
    "hidden": false,
@@ -743,7 +753,8 @@
      "label": "256GB",
      "price": 71999,
      "mrp": null,
-     "stock": true
+     "stock": true,
+     "hidden": true
     }
    ],
    "hidden": false,
@@ -792,7 +803,8 @@
      "label": "256GB",
      "price": 119999,
      "mrp": null,
-     "stock": true
+     "stock": true,
+     "hidden": true
     }
    ],
    "hidden": false,
@@ -825,7 +837,8 @@
      "label": "12GB + 256GB",
      "price": 84999,
      "mrp": null,
-     "stock": true
+     "stock": true,
+     "hidden": true
     }
    ],
    "hidden": false,
@@ -872,7 +885,8 @@
      "label": "512GB",
      "price": 77999,
      "mrp": null,
-     "stock": true
+     "stock": true,
+     "hidden": true
     }
    ],
    "hidden": false,
@@ -912,14 +926,16 @@
      "label": "256GB",
      "price": 62999,
      "mrp": null,
-     "stock": true
+     "stock": true,
+     "hidden": true
     },
     {
      "id": "12-256",
      "label": "12GB + 256GB",
      "price": 72499,
      "mrp": null,
-     "stock": true
+     "stock": true,
+     "hidden": true
     }
    ],
    "hidden": false,
@@ -952,21 +968,24 @@
      "label": "8GB + 128GB",
      "price": 46999,
      "mrp": null,
-     "stock": true
+     "stock": true,
+     "hidden": true
     },
     {
      "id": "256",
      "label": "256GB",
      "price": 54499,
      "mrp": null,
-     "stock": true
+     "stock": true,
+     "hidden": true
     },
     {
      "id": "12-256",
      "label": "12GB + 256GB",
      "price": 63999,
      "mrp": null,
-     "stock": true
+     "stock": true,
+     "hidden": true
     }
    ],
    "hidden": false,
@@ -999,7 +1018,8 @@
      "label": "12GB + 256GB",
      "price": 46499,
      "mrp": null,
-     "stock": true
+     "stock": true,
+     "hidden": true
     }
    ],
    "hidden": false,
@@ -1046,21 +1066,24 @@
      "label": "6GB + 128GB",
      "price": 35999,
      "mrp": null,
-     "stock": true
+     "stock": true,
+     "hidden": true
     },
     {
      "id": "8-128",
      "label": "8GB + 128GB",
      "price": 40999,
      "mrp": null,
-     "stock": true
+     "stock": true,
+     "hidden": true
     },
     {
      "id": "8-256",
      "label": "8GB + 256GB",
      "price": 47499,
      "mrp": null,
-     "stock": true
+     "stock": true,
+     "hidden": true
     }
    ],
    "hidden": false,
@@ -1100,21 +1123,24 @@
      "label": "6GB + 128GB",
      "price": 27999,
      "mrp": null,
-     "stock": true
+     "stock": true,
+     "hidden": true
     },
     {
      "id": "6-128ta",
      "label": "6GB + 128GB (TA)",
      "price": 29999,
      "mrp": null,
-     "stock": true
+     "stock": true,
+     "hidden": true
     },
     {
      "id": "8-128",
      "label": "8GB + 128GB",
      "price": 30999,
      "mrp": null,
-     "stock": true
+     "stock": true,
+     "hidden": true
     }
    ],
    "hidden": false,
@@ -1148,7 +1174,8 @@
      "label": "4GB + 128GB",
      "price": 20999,
      "mrp": null,
-     "stock": true
+     "stock": true,
+     "hidden": true
     }
    ],
    "hidden": false,
@@ -1173,7 +1200,8 @@
      "price": 45500,
      "mrp": 69999,
      "stock": true,
-     "offer": "₹5,000 card cashback"
+     "offer": "₹5,000 card cashback",
+     "hidden": true
     },
     {
      "id": "12-256",
@@ -1181,7 +1209,8 @@
      "price": 50500,
      "mrp": null,
      "stock": true,
-     "offer": "₹5,000 card cashback"
+     "offer": "₹5,000 card cashback",
+     "hidden": true
     }
    ],
    "hidden": false,
@@ -1241,7 +1270,8 @@
      "price": 33500,
      "mrp": 49999,
      "stock": true,
-     "offer": "₹3,000 card cashback"
+     "offer": "₹3,000 card cashback",
+     "hidden": true
     },
     {
      "id": "8-256",
@@ -1249,7 +1279,8 @@
      "price": 36500,
      "mrp": 54999,
      "stock": true,
-     "offer": "₹3,000 card cashback"
+     "offer": "₹3,000 card cashback",
+     "hidden": true
     }
    ],
    "hidden": false,
@@ -1308,14 +1339,16 @@
      "label": "6GB + 128GB",
      "price": 26000,
      "mrp": 39999,
-     "stock": true
+     "stock": true,
+     "hidden": true
     },
     {
      "id": "8-256",
      "label": "8GB + 256GB",
      "price": 29000,
      "mrp": null,
-     "stock": true
+     "stock": true,
+     "hidden": true
     }
    ],
    "hidden": false,
@@ -1371,14 +1404,16 @@
      "label": "6GB + 128GB",
      "price": 22500,
      "mrp": 39999,
-     "stock": true
+     "stock": true,
+     "hidden": true
     },
     {
      "id": "8-128",
      "label": "8GB + 128GB",
      "price": 25500,
      "mrp": 39999,
-     "stock": true
+     "stock": true,
+     "hidden": true
     }
    ],
    "hidden": false,
@@ -1434,14 +1469,16 @@
      "label": "4GB + 128GB",
      "price": 19500,
      "mrp": 39999,
-     "stock": true
+     "stock": true,
+     "hidden": true
     },
     {
      "id": "6-128",
      "label": "6GB + 128GB",
      "price": 21500,
      "mrp": 39999,
-     "stock": true
+     "stock": true,
+     "hidden": true
     }
    ],
    "hidden": false,
@@ -1498,21 +1535,24 @@
      "label": "4GB + 64GB",
      "price": 15500,
      "mrp": 16999,
-     "stock": true
+     "stock": true,
+     "hidden": true
     },
     {
      "id": "4-128",
      "label": "4GB + 128GB",
      "price": 17500,
      "mrp": null,
-     "stock": true
+     "stock": true,
+     "hidden": true
     },
     {
      "id": "6-128",
      "label": "6GB + 128GB",
      "price": 19000,
      "mrp": null,
-     "stock": true
+     "stock": true,
+     "hidden": true
     }
    ],
    "hidden": false,
@@ -1569,7 +1609,8 @@
      "label": "4GB + 64GB",
      "price": 12000,
      "mrp": null,
-     "stock": true
+     "stock": true,
+     "hidden": true
     }
    ],
    "hidden": false,
@@ -1627,21 +1668,24 @@
      "label": "4GB + 64GB",
      "price": 15000,
      "mrp": 26500,
-     "stock": true
+     "stock": true,
+     "hidden": true
     },
     {
      "id": "4-128",
      "label": "4GB + 128GB",
      "price": 17000,
      "mrp": 30500,
-     "stock": true
+     "stock": true,
+     "hidden": true
     },
     {
      "id": "8-128",
      "label": "8GB + 128GB",
      "price": 23000,
      "mrp": 39000,
-     "stock": true
+     "stock": true,
+     "hidden": true
     }
    ],
    "hidden": false,
@@ -1708,14 +1752,16 @@
      "label": "4GB + 128GB",
      "price": 19000,
      "mrp": 42000,
-     "stock": true
+     "stock": true,
+     "hidden": true
     },
     {
      "id": "8-128",
      "label": "8GB + 128GB",
      "price": 25000,
      "mrp": 45000,
-     "stock": true
+     "stock": true,
+     "hidden": true
     }
    ],
    "hidden": false,
@@ -1741,14 +1787,16 @@
      "label": "4GB + 128GB",
      "price": 19500,
      "mrp": 43000,
-     "stock": true
+     "stock": true,
+     "hidden": true
     },
     {
      "id": "6-128",
      "label": "6GB + 128GB",
      "price": 21500,
      "mrp": 45000,
-     "stock": true
+     "stock": true,
+     "hidden": true
     }
    ],
    "hidden": false,
@@ -1810,7 +1858,8 @@
      "price": 31000,
      "mrp": 50000,
      "stock": true,
-     "offer": "₹1,500 card cashback"
+     "offer": "₹1,500 card cashback",
+     "hidden": true
     },
     {
      "id": "12-256",
@@ -1818,7 +1867,8 @@
      "price": 35000,
      "mrp": 60000,
      "stock": true,
-     "offer": "₹2,000 card cashback"
+     "offer": "₹2,000 card cashback",
+     "hidden": true
     },
     {
      "id": "12-512",
@@ -1826,7 +1876,8 @@
      "price": 39000,
      "mrp": 65000,
      "stock": true,
-     "offer": "₹2,000 card cashback"
+     "offer": "₹2,000 card cashback",
+     "hidden": true
     }
    ],
    "hidden": false,
@@ -1885,7 +1936,8 @@
      "price": 40000,
      "mrp": 70000,
      "stock": true,
-     "offer": "₹3,000 card cashback"
+     "offer": "₹3,000 card cashback",
+     "hidden": true
     },
     {
      "id": "12-256",
@@ -1893,7 +1945,8 @@
      "price": 43000,
      "mrp": 75000,
      "stock": true,
-     "offer": "₹3,000 card cashback"
+     "offer": "₹3,000 card cashback",
+     "hidden": true
     }
    ],
    "hidden": false,
@@ -1952,7 +2005,8 @@
      "price": 48000,
      "mrp": 85000,
      "stock": true,
-     "offer": "₹3,000 card cashback"
+     "offer": "₹3,000 card cashback",
+     "hidden": true
     }
    ],
    "hidden": false,
@@ -2011,7 +2065,8 @@
      "price": 55000,
      "mrp": 90000,
      "stock": true,
-     "offer": "₹3,000 card cashback"
+     "offer": "₹3,000 card cashback",
+     "hidden": true
     },
     {
      "id": "12-256",
@@ -2019,7 +2074,8 @@
      "price": 60000,
      "mrp": 95000,
      "stock": true,
-     "offer": "₹3,000 card cashback"
+     "offer": "₹3,000 card cashback",
+     "hidden": true
     }
    ],
    "hidden": false,
