@@ -3231,6 +3231,65 @@
    "hidden": false,
    "offers": [],
    "photoNote": ""
+  },
+  {
+   "id": "apple-airpods-5",
+   "brand": "Apple",
+   "name": "AirPods 5",
+   "display": "Wireless earbuds",
+   "chip": "",
+   "cam": "",
+   "front": "",
+   "batt": "",
+   "os": "",
+   "highlights": "",
+   "src": "https://www.apple.com/in/",
+   "colours": [],
+   "variants": [
+    {
+     "id": "normal",
+     "label": "Normal",
+     "price": 13500,
+     "mrp": null,
+     "stock": true
+    },
+    {
+     "id": "anc",
+     "label": "With ANC",
+     "price": 17000,
+     "mrp": null,
+     "stock": true
+    }
+   ],
+   "hidden": false,
+   "offers": [],
+   "photoNote": ""
+  },
+  {
+   "id": "apple-watch-12",
+   "brand": "Apple",
+   "name": "Apple Watch 12",
+   "display": "42mm",
+   "chip": "",
+   "cam": "",
+   "front": "",
+   "batt": "",
+   "os": "",
+   "highlights": "",
+   "src": "https://www.apple.com/in/",
+   "colours": [],
+   "variants": [
+    {
+     "id": "42",
+     "label": "42mm",
+     "price": 54000,
+     "mrp": null,
+     "stock": true
+    }
+   ],
+   "hidden": false,
+   "offers": [],
+   "photoNote": ""
   }
  ]
 }
