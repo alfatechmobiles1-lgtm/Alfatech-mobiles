@@ -203,7 +203,8 @@
      "price": 96500,
      "mrp": 99900,
      "stock": true,
-     "mrpLabel": "MOP"
+     "mrpLabel": "MOP",
+     "hidden": true
     }
    ],
    "hidden": false,
@@ -278,7 +279,8 @@
      "price": 87000,
      "mrp": 89900,
      "stock": true,
-     "mrpLabel": "MOP"
+     "mrpLabel": "MOP",
+     "hidden": true
     }
    ],
    "hidden": false,
@@ -317,7 +319,8 @@
      "price": 72500,
      "mrp": 74900,
      "stock": true,
-     "mrpLabel": "MOP"
+     "mrpLabel": "MOP",
+     "hidden": true
     }
    ],
    "hidden": false,
