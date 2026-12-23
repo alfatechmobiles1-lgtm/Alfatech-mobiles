@@ -79,7 +79,7 @@
     {
      "id": "256",
      "label": "256GB",
-     "price": 175000,
+     "price": 173000,
      "mrp": 179900,
      "stock": true,
      "mrpLabel": "MOP"
@@ -142,7 +142,7 @@
     {
      "id": "256",
      "label": "256GB",
-     "price": 159900,
+     "price": 159000,
      "mrp": 164900,
      "stock": true,
      "mrpLabel": "MOP"
@@ -3169,6 +3169,65 @@
    ],
    "hidden": false,
    "offers": []
+  },
+  {
+   "id": "apple-ipad-a6",
+   "brand": "Apple",
+   "name": "iPad A6",
+   "display": "128GB Wi-Fi",
+   "chip": "",
+   "cam": "",
+   "front": "",
+   "batt": "",
+   "os": "",
+   "highlights": "",
+   "src": "https://www.apple.com/in/",
+   "colours": [],
+   "variants": [
+    {
+     "id": "128",
+     "label": "128GB Wi-Fi",
+     "price": 46000,
+     "mrp": null,
+     "stock": true
+    }
+   ],
+   "hidden": false,
+   "offers": [],
+   "photoNote": ""
+  },
+  {
+   "id": "apple-watch-s3",
+   "brand": "Apple",
+   "name": "Apple Watch S3",
+   "display": "40mm and 44mm",
+   "chip": "",
+   "cam": "",
+   "front": "",
+   "batt": "",
+   "os": "",
+   "highlights": "",
+   "src": "https://www.apple.com/in/",
+   "colours": [],
+   "variants": [
+    {
+     "id": "40",
+     "label": "40mm",
+     "price": 25000,
+     "mrp": null,
+     "stock": true
+    },
+    {
+     "id": "44",
+     "label": "44mm",
+     "price": 33000,
+     "mrp": null,
+     "stock": true
+    }
+   ],
+   "hidden": false,
+   "offers": [],
+   "photoNote": ""
   }
  ]
 }
